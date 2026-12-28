@@ -18,4 +18,4 @@ Python, Java, C, SQL, MySQL e n8n.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/filipe-c-11664113a)
+[LinkedIn](https://www.linkedin.com/in/falmeida0102)
